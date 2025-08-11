@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dilip Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Dilip Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">About Me</h2>
+      <p>Hello! I'm Dilip Kumar R, Aspiring and passionate software developer with a strong foundation in Java, cloud computing, and full-stack development, committed to building secure, scalable, and high-performance applications. Skilled in Java Spring Boot, React.js, Node.js, AWS, MongoDB, and SQL, with practical experience in secure file management systems, Chrome extensions, and AI-powered healthcare solutions. Eager to apply problem-solving abilities, collaborative mindset, and leadership skills to deliver innovative solutions, while continuously expanding knowledge in modern technologies. Proven track record through academic projects such as AES & RSA-encrypted file storage, student productivity tools, and CNN-based kidney stone detection, alongside certifications in AWS Cloud Foundations, MongoDB Basics, and IoT. Dedicated to contributing meaningfully to real-world projects, leveraging technical expertise and adaptability to drive success in dynamic work environments.
+
+</p>
+      <!-- Add more details from your resume -->
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Projects</h2>
+      <div class="row">
+        <!-- Example Project Card -->
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Student Buddy – Chrome Extension</h5>
+              <p class="card-text">Built a student productivity Chrome extension using HTML, CSS, and JavaScript. Included features like a to-do
+list, Pomodoro timer, and daily motivational quotes to help students stay organized and focused.</p>
+              <a href="#" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal1">Details</a>
+            </div>
+          </div>
+        </div>
+
+         <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Kidney Stone Detection using Deep Learning (CNN)</h5>
+              <p class="card-text">Built a classification model using VGG16 in TensorFlow to detect kidney stones. Achieved high accuracy through proper data preprocessing and augmentation.</p>
+              <a href="#" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal1">Details</a>
+            </div>
+          </div>
+        </div>
+
+         <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Portfolio Website</h5>
+              <p class="card-text">Developed a responsive personal portfolio website using React and Bootstrap to showcase projects, resume, and
+contact info. Deployed the site using AWS S3 and CloudFront for static hosting and fast content delivery.</p>
+              <a href="#" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal1">Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Add more project cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal Example -->
+  <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModalLabel1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalLabel1">Student Buddy – Chrome Extension</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Tech Stack: HTML, CSS, JavaScript, Chrome Extension API</p>
+          <p>Built a student productivity Chrome extension using HTML, CSS, and JavaScript. Included features like a to-do
+list, Pomodoro timer, and daily motivational quotes to help students stay organized and focused.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModalLabel1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalLabel1">Kidney Stone Detection using Deep Learning (CNN)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Tech Stack: Google Colab, Python, TensorFlow, VGG16</p>
+          <p>Built a classification model using VGG16 in TensorFlow to detect kidney stones. Achieved high accuracy through proper data preprocessing and augmentation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModalLabel1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalLabel1">Portfolio Website</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Tech Stack: React.js, Bootstrap, AWS S3 and CloudFront</p>
+          <p>Developed a responsive personal portfolio website using React and Bootstrap to showcase projects, resume, and
+contact info. Deployed the site using AWS S3 and CloudFront for static hosting and fast content delivery.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Section -->
+  <section id="resume" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">Resume</h2>
+      <ul class="nav nav-tabs" id="resumeTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="education-tab" data-bs-toggle="tab" data-bs-target="#education" type="button" role="tab">Education</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="experience-tab" data-bs-toggle="tab" data-bs-target="#experience" type="button" role="tab">Experience</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="skills-tab" data-bs-toggle="tab" data-bs-target="#skills" type="button" role="tab">Skills</button>
+        </li>
+      </ul>
+      <div class="tab-content mt-3" id="resumeTabContent">
+        <div class="tab-pane fade show active" id="education" role="tabpanel">
+          <!-- Fill with education details from your resume -->
+          <ul>
+            <ul>B.E Computer Science And Engineering (CGPA : 7.8) in Saveetha Engineering College</ul>
+            <p></p>
+            <ul>Certifications :
+              <li>AWS Cloud Foundations – Amazon Web Services</li>
+              <li>MongoDB Basics – MongoDB</li>
+              <li>Introduction to Internet of Things – NPTEL</li>
+            </ul>
+          </ul>
+        </div>
+        <div class="tab-pane fade" id="experience" role="tabpanel">
+          <!-- Fill with experience details from your resume -->
+          <ul>
+            <li>Company : Retech Private Solutions ltd</li>
+            <li>Role : Full Stack Development</li>
+            <li>Duration : 25th June 2024 - 25th July 2024</li>
+            <li>Hands on Experience : A secure full-stack web application that enables users to upload and download files safely. All files are encrypted
+on upload and decrypted on download using AES (for file content) and RSA (for key encryption). Built using
+Java Spring Boot for backend, React.js for frontend, and MySQL for data storage.</li>          
+          </ul>
+        </div>
+        <div class="tab-pane fade" id="skills" role="tabpanel">
+          <!-- Fill with skills from your resume -->
+          <ul>
+            <li>Technical skills : Java, C basics, Python basics, SQL, React.js, Node.js</li>
+            <li>Soft skills : Problem Solving, Active Listening, Team Collaboration, Leadership</li>
+            <li>Platform : AWS, MongoDB</li>
+          </ul>
+        </div>
+      </div>
+      <a href="assets/DILIP'S_NEW_RESUME.pdf" class="btn btn-primary mt-3" download>Download Full Resume (PDF)</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Contact</h2>
+      <form id="contactForm">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="3" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-success">Send</button>
+      </form>
+      <div id="formAlert" class="alert alert-success mt-3 d-none">Thank you for contacting me!</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center py-3">
+    <div class="container">
+      &copy; 2025 Dilip Portfolio. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS and custom JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

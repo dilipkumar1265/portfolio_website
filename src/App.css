@@ -1,0 +1,23 @@
+body {
+  scroll-behavior: smooth;
+  background: #f8f9fa;
+}
+section {
+  min-height: 60vh;
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+.card {
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
